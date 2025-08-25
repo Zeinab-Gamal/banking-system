@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Mohammed",
+    "Mail": "mohamed@gmail.com",
+    "Gender": "Male",
+    "City": "Cairo",
+    "Phone Num": "0101",
+    "Age": "28",
+    "Id": 0,
+    "Password": "123",
+    "Balance": 150
+  },
+  {
+    "Name": "Ahmed",
+    "Mail": "mohamed@gmail.com",
+    "Gender": "Male",
+    "City": "Cairo",
+    "Phone Num": "0101",
+    "Age": "28",
+    "Id": 1,
+    "Password": "123",
+    "Balance": 900
+  },
+  {
+    "Name": "zeinab",
+    "Mail": "zeinab@gmial.com",
+    "Gender": "f",
+    "City": "assiut",
+    "Phone Num": "01010",
+    "Age": "17",
+    "Id": 2,
+    "Password": "123",
+    "Balance": 480
+  }
+]
