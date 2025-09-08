@@ -25,13 +25,6 @@ Language: Python
 
 Storage: JSON file
 
-▶️ How to Run
-
-Clone the repository:
-
-git clone https://github.com/your-username/banking-system.git
-cd banking-system
-
 
 Run the program:
 
